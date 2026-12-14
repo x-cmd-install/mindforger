@@ -1,36 +1,3 @@
-- repo: nix_stable_25_11
-  srcname: mindforger
-  visiblename: mindforger
-  version: 2.0.0
-  origversion: null
-  status: outdated
-  summary: Thinking Notebook & Markdown IDE
-  maintainers:
-    - nixos@cyplo.dev
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_11
-  srcname: mindforger
-  visiblename: mindforger
-  version: 1.52.0
-  origversion: null
-  status: outdated
-  summary: Thinking Notebook & Markdown IDE
-  maintainers:
-    - nixos@cyplo.dev
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_05
-  srcname: mindforger
-  visiblename: mindforger
-  version: 2.0.0
-  origversion: null
-  status: outdated
-  summary: Thinking Notebook & Markdown IDE
-  maintainers:
-    - nixos@cyplo.dev
-  licenses:
-    - GPL-2.0-or-later
 - repo: aur
   srcname: mindforger
   binname: mindforger
@@ -69,6 +36,39 @@
   srcname: mindforger
   visiblename: mindforger
   version: 1.52.0
+  origversion: null
+  status: outdated
+  summary: Thinking Notebook & Markdown IDE
+  maintainers:
+    - nixos@cyplo.dev
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_24_11
+  srcname: mindforger
+  visiblename: mindforger
+  version: 1.52.0
+  origversion: null
+  status: outdated
+  summary: Thinking Notebook & Markdown IDE
+  maintainers:
+    - nixos@cyplo.dev
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_05
+  srcname: mindforger
+  visiblename: mindforger
+  version: 2.0.0
+  origversion: null
+  status: outdated
+  summary: Thinking Notebook & Markdown IDE
+  maintainers:
+    - nixos@cyplo.dev
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_11
+  srcname: mindforger
+  visiblename: mindforger
+  version: 2.0.0
   origversion: null
   status: outdated
   summary: Thinking Notebook & Markdown IDE
