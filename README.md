@@ -48,12 +48,12 @@ Total: **219,682** lines of code across **705** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-14 | 1 | 2 | 0 | 0 | 3 | 4 |
-| 90d | 2026-09-14 | 4 | 27 | 1 | 4 | 5 | 77 |
-| last180d | 2026-06-16 | 6 | 40 | 1 | 9 | 5 | 155 |
-| 360d | 2025-12-18 | 6 | 41 | 1 | 10 | 5 | 194 |
-| last720d | 2024-12-23 | 6 | 42 | 1 | 14 | 7 | 225 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-15 | 1 | 2 | 0 | 0 | 3 | 4 |
+| 90d | 2026-09-15 | 4 | 26 | 1 | 3 | 5 | 77 |
+| last180d | 2026-06-17 | 6 | 40 | 1 | 9 | 5 | 155 |
+| 360d | 2025-12-19 | 6 | 41 | 1 | 10 | 5 | 194 |
+| last720d | 2024-12-24 | 6 | 42 | 1 | 14 | 7 | 225 |
 
 ## Release assets
 
@@ -69,6 +69,10 @@ Total: **219,682** lines of code across **705** files in the top 5 languages.
 | [mindforger_2.6.0_tarball.tgz](https://github.com/dvorka/mindforger/releases/download/2.6.0/mindforger_2.6.0_tarball.tgz) | 24.3 MiB | `native/unknown` |
 | [windows-installer-mindforger-2.6.0.exe](https://github.com/dvorka/mindforger/releases/download/2.6.0/windows-installer-mindforger-2.6.0.exe) | 91.2 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/mindforger). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for mindforger lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mindforger` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +82,4 @@ Install metadata for mindforger lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:57:18Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:22:46Z._
