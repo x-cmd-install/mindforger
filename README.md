@@ -48,12 +48,12 @@ Total: **219,682** lines of code across **705** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 3 | 0 |
-| last60d | 2026-10-17 | 1 | 2 | 0 | 0 | 5 | 4 |
-| 90d | 2026-09-17 | 4 | 25 | 1 | 3 | 7 | 77 |
-| last180d | 2026-06-19 | 6 | 40 | 1 | 9 | 7 | 155 |
-| 360d | 2025-12-21 | 6 | 41 | 1 | 10 | 7 | 194 |
-| last720d | 2024-12-26 | 6 | 42 | 1 | 14 | 9 | 225 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 3 | 0 |
+| last60d | 2026-10-18 | 1 | 0 | 0 | 0 | 5 | 4 |
+| 90d | 2026-09-18 | 4 | 25 | 1 | 3 | 7 | 77 |
+| last180d | 2026-06-20 | 6 | 40 | 1 | 9 | 7 | 155 |
+| 360d | 2025-12-22 | 6 | 41 | 1 | 10 | 7 | 194 |
+| last720d | 2024-12-27 | 6 | 42 | 1 | 14 | 8 | 225 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for mindforger lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:05:24Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T11:03:54Z._
