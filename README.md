@@ -38,22 +38,22 @@ Total: **219,682** lines of code across **705** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,736 · **Forks**: 172 · **Open issues**: 1,528 · **Contributors**: 11
+- **Stars**: 2,736 · **Forks**: 172 · **Open issues**: 1,529 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 67 · **Open PRs**: 1 · **Closed issues**: 922 · **Open issues**: 606 · **Commits**: 2094
+- **Releases**: 18 · **Merged PRs**: 67 · **Open PRs**: 1 · **Closed issues**: 922 · **Open issues**: 607 · **Commits**: 2094
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 3 | 0 |
-| last60d | 2026-10-18 | 1 | 0 | 0 | 0 | 5 | 4 |
-| 90d | 2026-09-18 | 4 | 25 | 1 | 3 | 7 | 77 |
-| last180d | 2026-06-20 | 6 | 40 | 1 | 9 | 7 | 155 |
-| 360d | 2025-12-22 | 6 | 41 | 1 | 10 | 7 | 194 |
-| last720d | 2024-12-27 | 6 | 42 | 1 | 14 | 8 | 225 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 4 | 0 |
+| last60d | 2026-10-19 | 1 | 0 | 0 | 0 | 6 | 4 |
+| 90d | 2026-09-19 | 4 | 24 | 1 | 3 | 8 | 77 |
+| last180d | 2026-06-21 | 6 | 40 | 1 | 9 | 8 | 155 |
+| 360d | 2025-12-23 | 6 | 41 | 1 | 10 | 8 | 194 |
+| last720d | 2024-12-28 | 6 | 42 | 1 | 14 | 9 | 225 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for mindforger lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:03:54Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:15:35Z._
