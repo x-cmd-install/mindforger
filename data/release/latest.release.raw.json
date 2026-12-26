@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6058190,
       "digest": "sha256:611548a235bb79504339eb5de4154b756c703b8370a47c61a9abd3789946efa9",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-10-28T19:44:46Z",
       "updated_at": "2026-10-28T19:44:49Z",
       "browser_download_url": "https://github.com/dvorka/mindforger/releases/download/2.6.0/mindforger-2.5.0-1.fc43.aarch64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6153591,
       "digest": "sha256:d287d3b959a8bab9a8580faf4a52c3584fc75411e2d31634e3aec4925fcb97a3",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-10-28T19:44:37Z",
       "updated_at": "2026-10-28T19:44:40Z",
       "browser_download_url": "https://github.com/dvorka/mindforger/releases/download/2.6.0/mindforger-2.5.0-1.fc44.x86_64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 100773447,
       "digest": "sha256:efc990e09ef001a3b8bf4b139a30fb8c768c9bc5bf42fc78dd1ff7d50b19c992",
-      "download_count": 113,
+      "download_count": 116,
       "created_at": "2026-10-28T17:55:40Z",
       "updated_at": "2026-10-28T17:56:10Z",
       "browser_download_url": "https://github.com/dvorka/mindforger/releases/download/2.6.0/mindforger-2.6.0-20261028.170459-intel.dmg"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 59649912,
       "digest": "sha256:6fdb45f910f8898ce91eb77cd3c8b37e11dadae7de112b4ea9a6e13b7c55bca4",
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2026-10-28T17:56:10Z",
       "updated_at": "2026-10-28T17:56:30Z",
       "browser_download_url": "https://github.com/dvorka/mindforger/releases/download/2.6.0/mindforger-2.6.0.flatpak"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 150880256,
       "digest": "sha256:49352fe6f6bd73087c738e9c8cddc5fc7fba4493b84a9ae65b1ed69ef6508b16",
-      "download_count": 81,
+      "download_count": 83,
       "created_at": "2026-10-28T17:56:30Z",
       "updated_at": "2026-10-28T17:57:14Z",
       "browser_download_url": "https://github.com/dvorka/mindforger/releases/download/2.6.0/mindforger_2.6.0_amd64.snap"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 95588503,
       "digest": "sha256:6f63e1d57f5bb946417c1a65191cbabfa1f77a95420ce258b768fc17dd9ed96b",
-      "download_count": 1170,
+      "download_count": 1221,
       "created_at": "2026-10-28T17:57:14Z",
       "updated_at": "2026-10-28T17:57:43Z",
       "browser_download_url": "https://github.com/dvorka/mindforger/releases/download/2.6.0/windows-installer-mindforger-2.6.0.exe"
@@ -363,5 +363,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/dvorka/mindforger/tarball/2.6.0",
   "zipball_url": "https://api.github.com/repos/dvorka/mindforger/zipball/2.6.0",
-  "body": "<img width=\"943\" height=\"687\" alt=\"rel-260-screenshot\" src=\"https://github.com/user-attachments/assets/ada712b7-1e69-48c4-9094-e951882f1e2a\" />\r\n\r\nThis **minor** [MindForger](https://www.mindforger.com/) release brings editor minimap, find Note by metadata, hierarchical recent Notes, associations colorized by score, Mermaid diagrams upgrade, beautiful Windows UX and revamped AUR package for Arch Linux.\r\n\r\n* **Editor**\r\n    * Editor minimap - narrow strip on the right side of Note and Notebook editors shows the overview of the edited text in syntax highlighting colors w/ the visible part of the text marked - click it to jump.\r\n    * Note and Notebook editor is wider than the Notebook outline shown next to it - the outline/editor ratio is newly 40%/60%.\r\n    * Editor line numbers can be hidden in Preferences.\r\n    * Light theme editor syntax highlighting newly uses vivid, high contrast colors (e.g. italic text was nearly black).\r\n* **Find and navigation**\r\n    * Find Note by Metadata shows Notes in a table w/ name, size (text bytes), reads, writes, created and modified columns which can be used for sorting to find the biggest, oldest or most visited Notes.\r\n    * Recent Notes view shows the history as a tree where consecutive Notes from the same Notebook are grouped under the Notebook.\r\n    * Recent Notes view toggle to show Notes which were recently viewed or edited, or edited only.\r\n    * Opened Notebook shelf shows the shelf name in the table header.\r\n    * `Esc` leaves the command palette and gives focus to the next component in the view.\r\n* **Mind inspired features**\r\n    * Associations panel bars are colored green/orange/red by the association score.\r\n* **HTML preview**\r\n    * Mermaid diagrams upgraded from mermaid.js 7.1.0 to 12.2.0 - new diagram types (mindmap, timeline, gitGraph, quadrant, ...) and syntax newly work, diagrams follow dark/light HTML theme.\r\n    * Note view shows Note tags under the Note title - aligned w/ Notebook description view which shows Notebook tags under the title.\r\n* **Windows**\r\n    * Native theme newly uses the Windows palette: selected rows in Notebook/Note tables, outline tree, enabled status bar `ADLMSTW` diodes, ...\r\n    * Native theme editor newly has VSCode light inspired Markdown syntax highlighting.\r\n    * Editor font is never smaller than the application font (from Monospace to Consolas), UI newly follows Windows display scaling including fractional factors.\r\n    * Application font (Notebook and Note names in tables and outline tree, command palette, `ADLMSTW` diodes, Note name and buttons in the editor, ...) is newly Windows UI font (Segoe UI 9pt like menu) - it used to be smaller and it was tiny when MindForger was started after display scaling had been changed (e.g. 100% > 300% on 4K) without signing out.\r\n* **Distributions**\r\n    * Arch Linux - upstream reference PKGBUILD for the [AUR mindforger](https://aur.archlinux.org/packages/mindforger) package (Qt WebKit) is newly maintained in `build/arch/` and verified in an Arch Linux Docker container.\r\n    * MindForger can be built w/ CMake 4 (e.g. on Arch Linux) - the bundled cmark-gfm newly requires CMake 3.5 and all maintained build scripts pass CMake 4 compatibility.\r\n* **Fixes**\r\n    * Menu and main toolbar icons are newly darkened on light menus/toolbar (native and light themes) on Windows, Linux and macOS to be readable.\r\n    * Blurry menu and toolbar icons on Linux and macOS HiDPI displays (4K, Retina, scaling set by `QT_SCALE_FACTOR`) - icons are rendered in device pixels.\r\n    * Native theme on Linux and macOS (light mode) had no editor syntax highlighting - it newly follows OS light/dark palette.\r\n    * macOS native dark theme colors todo tasks in the editor (previously they were black, i.e. invisible) and in progress tasks are orange.\r\n    * Editor syntax highlighting no longer shows underscores inside words (e.g. `this_is_function_name_`) as italic, and bold requires non-whitespace before the closing `*` (e.g. `aaa *bbb * ccc` is not bold).\r\n    * Find Notebook by Name (`Ctrl-Shift-B`) finds only Notebooks which are on the shelf when a Notebook shelf is opened.\r\n\r\n---\r\n\r\n[Ubuntu PPA](https://launchpad.net/~ultradvorka/+archive/ubuntu/productivity/+packages) | [Debian PPA](http://mindforger.com/debian-ppa/) | [Fedora COPR](https://copr.fedorainfracloud.org/coprs/dvorka/mindforger/) |  [Windows nightly builds](https://ci.appveyor.com/project/dvorka/mindforger/build/artifacts)\r\n\r\n[![Download MindForger](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/mindforger/files/2.6.0/)"
+  "body": "<img width=\"943\" height=\"687\" alt=\"rel-260-screenshot\" src=\"https://github.com/user-attachments/assets/ada712b7-1e69-48c4-9094-e951882f1e2a\" />\r\n\r\nThis **minor** [MindForger](https://www.mindforger.com/) release brings editor minimap, find Note by metadata, hierarchical recent Notes, associations colorized by score, Mermaid diagrams upgrade, beautiful Windows UX and revamped AUR package for Arch Linux.\r\n\r\n* **Editor**\r\n    * Editor minimap - narrow strip on the right side of Note and Notebook editors shows the overview of the edited text in syntax highlighting colors w/ the visible part of the text marked - click it to jump.\r\n    * Note and Notebook editor is wider than the Notebook outline shown next to it - the outline/editor ratio is newly 40%/60%.\r\n    * Editor line numbers can be hidden in Preferences.\r\n    * Light theme editor syntax highlighting newly uses vivid, high contrast colors (e.g. italic text was nearly black).\r\n* **Find and navigation**\r\n    * Find Note by Metadata shows Notes in a table w/ name, size (text bytes), reads, writes, created and modified columns which can be used for sorting to find the biggest, oldest or most visited Notes.\r\n    * Recent Notes view shows the history as a tree where consecutive Notes from the same Notebook are grouped under the Notebook.\r\n    * Recent Notes view toggle to show Notes which were recently viewed or edited, or edited only.\r\n    * Opened Notebook shelf shows the shelf name in the table header.\r\n    * `Esc` leaves the command palette and gives focus to the next component in the view.\r\n* **Mind inspired features**\r\n    * Associations panel bars are colored green/orange/red by the association score.\r\n* **HTML preview**\r\n    * Mermaid diagrams upgraded from mermaid.js 7.1.0 to 12.2.0 - new diagram types (mindmap, timeline, gitGraph, quadrant, ...) and syntax newly work, diagrams follow dark/light HTML theme.\r\n    * Note view shows Note tags under the Note title - aligned w/ Notebook description view which shows Notebook tags under the title.\r\n* **Windows**\r\n    * Native theme newly uses the Windows palette: selected rows in Notebook/Note tables, outline tree, enabled status bar `ADLMSTW` diodes, ...\r\n    * Native theme editor newly has VSCode light inspired Markdown syntax highlighting.\r\n    * Editor font is never smaller than the application font (from Monospace to Consolas), UI newly follows Windows display scaling including fractional factors.\r\n    * Application font (Notebook and Note names in tables and outline tree, command palette, `ADLMSTW` diodes, Note name and buttons in the editor, ...) is newly Windows UI font (Segoe UI 9pt like menu) - it used to be smaller and it was tiny when MindForger was started after display scaling had been changed (e.g. 100% > 300% on 4K) without signing out.\r\n* **Distributions**\r\n    * Arch Linux - upstream reference PKGBUILD for the [AUR mindforger](https://aur.archlinux.org/packages/mindforger) package (Qt WebKit) is newly maintained in `build/arch/` and verified in an Arch Linux Docker container.\r\n    * MindForger can be built w/ CMake 4 (e.g. on Arch Linux) - the bundled cmark-gfm newly requires CMake 3.5 and all maintained build scripts pass CMake 4 compatibility.\r\n* **Fixes**\r\n    * Menu and main toolbar icons are newly darkened on light menus/toolbar (native and light themes) on Windows, Linux and macOS to be readable.\r\n    * Blurry menu and toolbar icons on Linux and macOS HiDPI displays (4K, Retina, scaling set by `QT_SCALE_FACTOR`) - icons are rendered in device pixels.\r\n    * Native theme on Linux and macOS (light mode) had no editor syntax highlighting - it newly follows OS light/dark palette.\r\n    * macOS native dark theme colors todo tasks in the editor (previously they were black, i.e. invisible) and in progress tasks are orange.\r\n    * Editor syntax highlighting no longer shows underscores inside words (e.g. `this_is_function_name_`) as italic, and bold requires non-whitespace before the closing `*` (e.g. `aaa *bbb * ccc` is not bold).\r\n    * Find Notebook by Name (`Ctrl-Shift-B`) finds only Notebooks which are on the shelf when a Notebook shelf is opened.\r\n\r\n---\r\n\r\n[Ubuntu PPA](https://launchpad.net/~ultradvorka/+archive/ubuntu/productivity/+packages) | [Debian PPA](http://mindforger.com/debian-ppa/) | [Fedora COPR](https://copr.fedorainfracloud.org/coprs/dvorka/mindforger/) |  [Windows nightly builds](https://ci.appveyor.com/project/dvorka/mindforger/build/artifacts)\r\n\r\n[![Download MindForger](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/mindforger/files/2.6.0/)",
+  "reactions": {
+    "url": "https://api.github.com/repos/dvorka/mindforger/releases/426916399/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
